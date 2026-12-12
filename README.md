@@ -1,5 +1,5 @@
 # Brian Umlang's Portfolio
-# Master of Science in Applied Data Science, Syracuse University
+## Master of Science in Applied Data Science, Syracuse University
 
 This portfolio contains coursework from the Applied Data Science master's program at Syracuse University's School of Information Studies. It includes a written report and presentation that summarize the program, and a folder for each of four projects with the work and data behind it.
 
